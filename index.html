@@ -159,16 +159,15 @@ p.ex1 {
   <div id="last-updated">Loading last update time...</div>
 
   <!-- Verify Button -->
-  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px:">
+  <button onclick="verifyLastUpdatedTime()" style="display: block; margin: 10px auto; padding: 8px 16px;">
       Verify Last Modified Time
   </button>
-
   <script>
     async function getLastUpdatedTime() {
       const username = 'FEPSFY7006954';
       const repo = 'FY7006954';
 
-      const url = 'https://api.github.com/repos/${username}/${repo}/commits';
+      const url = `https://api.github.com/repos/${username}/${repo}/commits`;
 
       try {
           const response = await fetch(url, {
@@ -178,15 +177,15 @@ p.ex1 {
               }
           });
           if (!response.ok) {
-              throw new Error('Error fetching data: ${response.status} - ${response.statusText}');
+              throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
           }
 
           const commits = await response.json();
-          if (commits && commits.lenght > 0) {
+          if (commits && commits.length > 0) {
               const lastCommitDate = new Date (commits[0].commit.committer.date);
 
               // Displaying the time load 
-              document.getElementById('last-updated').innerText = 'Last Modified Time: ${lastCommitDate.toLocaleString()}';
+              document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
           } else {
               document.getElementById('last-updated').innerText = 'No commits found in the repository.';
           }
