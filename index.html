@@ -102,6 +102,47 @@ Obstacle detection begins with sensors that collect information about the surrou
 One approach to obstacle detection involves the use of cameras. Monocular cameras capture two-dimensional images and rely on image processing to estimate depth, whereas stereo cameras compare images captured from two different viewpoints to determine the distance to surrounding objects (<a href="#ZenaTech">ZenaTech, no date</a>; <a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
 Unlike camera-based systems, Light Detection and Ranging (LiDAR) uses laser pulses to measure distances. By measuring the time taken for reflected light to return, LiDAR can calculate distances and generate three-dimensional maps of the surrounding environment (<a href="#ZenaTech">ZenaTech, no date</a>).
 A similar measurement principle is used by ultrasonic sensors. However, instead of laser light, these sensors emit high-frequency sound waves and calculate the distance to nearby objects by measuring the time taken for their echoes to return (<a href="#ZenaTech">ZenaTech, no date</a>; <a href="#Tanwar2023">Tanwar, Sharma and Mittal, 2023</a>). Another technique involves the use of radar (Radio Detection and Ranging), which uses reflected radio waves to detect objects and can operate in conditions where vision-based systems may struggle (<a href="#Dukowitz2026">Dukowitz, 2026</a>; <a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
+      Table 1. Comparison of sensors used for drone obstacle detection
+       <table>
+    <tr>
+      <th>Sensor</th>
+      <th>Operating principle</th>
+      <th>Advantage</th>
+      <th>Limitation</th>
+    </tr>
+    <tr>
+      <td>Monocular camera</td>
+      <td>Captures two-dimensional images and uses image processing to estimate depth</td>
+      <td>Low cost and lightweight design</td>
+      <td>Difficulty estimating depth in environments with few visual features</td>
+    </tr>
+    <tr>
+      <td>Stereo camera</td>
+      <td>Estimates depth by comparing images from two different viewpoints</td>
+      <td>Provides depth information</td>
+      <td>Reduced performance in poor lighting conditions</td>
+    </tr>
+    <tr>
+      <td>LiDAR</td>
+      <td>Measures distances using reflected laser pulses</td>
+      <td>Enables accurate distance measurements and 3D mapping</td>
+      <td>Relatively high cost</td>
+    </tr>
+    <tr>
+      <td>Ultrasonic sensor</td>
+      <td>Measures the time taken for reflected sound waves to return</td>
+      <td>Suitable for short-range obstacle detection</td>
+      <td>Limited detection range</td>
+    </tr>
+    <tr>
+      <td>Radar</td>
+      <td>Uses radio waves to detect objects</td>
+      <td>Can operate in low-light conditions</td>
+      <td>Some radar systems, such as MIMO radar, may require complex signal processing</td>
+    </tr>
+  </table>
+      Source: Author's compilation based on <a href="#Tanwar2023">Tanwar, Sharma and Mittal, 2023</a>, <a href="#Merei2025">Merei <i>et al.</i>, 2025</a>, <a href="#Dukowitz2026">Dukowitz, 2026</a> and <a href="#ZenaTech">ZenaTech, no date</a>.
+As shown in Table 1, each sensing technology has its own strengths and limitations. Combining measurements from multiple sensors, known as sensor fusion, can provide complementary information and support more reliable navigation (<a href="#Merei2025">Merei <i>et al.</i>, 2025</a>; <a href="#Alissa2026">Alissa, 2026</a>). 
     </pre>
     </p> 
 
