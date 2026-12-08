@@ -90,7 +90,6 @@ Autonomous drones rely on sensors and navigation algorithms to detect and avoid 
   <h3 id="Introduction">Introduction</h3>
   <p class="ex1">
   <pre id="Introduction_InText">
-    <pre>
 Drones are used in various applications, including infrastructure inspection, agriculture, delivery services, and search and rescue operations (<a href="#ZenaTech">ZenaTech, no date</a>). However, operating in complex environments presents significant navigation challenges. Static obstacles, such as buildings and trees, and dynamic obstacles, such as birds and other drones, can obstruct flight paths and create collision risks (<a href="#Merei2025">Merei <i>et al.</i>, 2025</a>). Autonomous navigation requires a drone to obtain information about its surroundings, estimate its position and determine appropriate movements without continuous human intervention (<a href="#Alissa2026">Alissa, 2026</a>). This article examines how sensors and navigation algorithms enable autonomous drones to detect and avoid obstacles.
     </pre>
     </p>
@@ -99,7 +98,6 @@ Drones are used in various applications, including infrastructure inspection, ag
   <h3 id="How drones detect obstacles">How drones detect obstacles</h3>
   <p class="ex1">
   <pre id="Detection_InText">
-    <pre>
 Obstacle detection begins with sensors that collect information about the surrounding environment. Different sensing technologies operate according to different physical principles, providing information that supports obstacle detection, mapping and navigation (<a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
 One approach to obstacle detection involves the use of cameras. Monocular cameras capture two-dimensional images and rely on image processing to estimate depth, whereas stereo cameras compare images captured from two different viewpoints to determine the distance to surrounding objects (<a href="#ZenaTech">ZenaTech, no date</a>; <a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
 Unlike camera-based systems, Light Detection and Ranging (LiDAR) uses laser pulses to measure distances. By measuring the time taken for reflected light to return, LiDAR can calculate distances and generate three-dimensional maps of the surrounding environment (<a href="#ZenaTech">ZenaTech, no date</a>).
@@ -154,7 +152,6 @@ As shown in Table 1, each sensing technology has its own strengths and limitatio
   <h3 id="Localisation and environment mapping">Localisation and environment mapping</h3>
   <p class="ex1">
   <pre id="Localisation_InText">
-    <pre>  
 Detecting obstacles is only one part of autonomous navigation. A drone must also estimate its own position to navigate its surroundings. Global Navigation Satellite Systems (GNSS) provide positioning information. However, tall buildings can obstruct satellite signals, reducing their availability in urban environments. Combining GNSS with cameras, LiDAR and inertial measurement units (IMUs), which provide information about acceleration and orientation, can support more reliable localisation under these conditions (<a href="#ZenaTech">ZenaTech, no date</a>; <a href="#Alissa2026">Alissa, 2026</a>).
 Simultaneous Localisation and Mapping (SLAM) enables a drone to estimate its position while constructing a map of its surroundings. This technique is particularly useful in environments where Global Positioning System (GPS) signals are unavailable (<a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
 Environmental maps help drones identify potential obstructions and plan suitable flight paths (<a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
@@ -165,7 +162,6 @@ Environmental maps help drones identify potential obstructions and plan suitable
   <h3 id="Obstacle avoidance">Obstacle avoidance</h3>
   <p class="ex1">
   <pre id="Avoidance_InText">
-    <pre>  
 One strategy to obstacle avoidance is path planning, which involves finding a suitable route between the drone's current position and its destination. <a href="#Pestana2019">Pestana <i>et al.</i> (2019)</a> developed a map-based planning method that prioritised maintaining a safe distance from obstacles while reducing unnecessary altitude changes and travel distance. Their method was successfully demonstrated during an outdoor flight experiment.
 Another approach involves the use of neural networks, which consist of interconnected computational units called artificial neurons. <a href="#Tanwar2023">Tanwar, Sharma and Mittal (2023)</a> combined two ultrasonic sensors with a recurrent neural network to control the drone's movements. By adjusting the strength of connections between neurons, the system adapted its turning behaviour in response to obstacles during V-REP simulations.
 <a href="#Karatzas2022">Karatzas <i>et al.</i> (2022)</a> investigated reinforcement learning, a machine learning technique in which an agent learns through rewards and penalties. In their system, reaching the destination was rewarded, while collisions with obstacles were penalised. Their Rainbow Deep Q-Network (DQN) agent processed depth images and information about the drone's position and destination. The researchers reported a mission success rate of 93.8% across 16 simulated missions in AirSim.
@@ -177,7 +173,6 @@ While <a href="#Pestana2019">Pestana <i>et al.</i> (2019)</a> relied on an obsta
   <h3 id="Conclusion">Conclusion</h3>
   <p class="ex1">
   <pre id="Conclusion_InText">
-    <pre>
 Autonomous drones use sensors to obtain information about their surroundings, while navigation algorithms process this information to estimate position, plan flight paths and avoid obstacles. Combining different sensing technologies can support more reliable navigation (<a href="#Alissa2026">Alissa, 2026</a>). Although map-based planning and neural networks demonstrate potential for autonomous obstacle avoidance, several limitations remain. These include difficulties reconstructing vegetation and surfaces with few visual features (<a href="#Pestana2019">Pestana <i>et al.</i>, 2019</a>), difficulties responding when both ultrasonic sensors are activated simultaneously (<a href="#Tanwar2023">Tanwar, Sharma and Mittal, 2023</a>) and difficulties making decisions when encountering large obstacles (<a href="#Karatzas2022">Karatzas <i>et al.</i>, 2022</a>). Furthermore, results obtained in simulated environments do not establish equivalent performance during real-world flights (<a href="#Karatzas2022">Karatzas <i>et al.</i>, 2022</a>; <a href="#Tanwar2023">Tanwar, Sharma and Mittal, 2023</a>). Therefore, reliable obstacle avoidance requires both effective sensing and appropriate navigation algorithms, supported by testing under realistic operating conditions.
     </pre>
     </p>
