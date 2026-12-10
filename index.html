@@ -333,8 +333,9 @@ Autonomous drones use sensors to obtain information about their surroundings, wh
     const LocalisationCount = displayWordCount("Localisation_InText");
     const AvoidanceCount = displayWordCount("Avoidance_InText");
     const ConclusionCount = displayWordCount("Conclusion_InText");
+    const HeadingsCount = displayWordCount("Introduction") + displayWordCount("How drones detect obstacles") + displayWordCount("Localisation and environment mapping") + displayWordCount("Obstacle avoidance") + displayWordCount("Conclusion");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + DetectionCount + LocalisationCount + AvoidanceCount + ConclusionCount;
+    const totalWordCount = IntroductionCount + DetectionCount + LocalisationCount + AvoidanceCount + ConclusionCount + HeadingsCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
