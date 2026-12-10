@@ -28,9 +28,22 @@
           tr:nth-child(even) {
             background-color: #dddddd;
           }
+          #sensorTable th {
+        background-color: #24445F;
+        color: white;
+    }
 
+    #sensorTable tr:nth-child(even) {
+        background-color: #EDF2F7;
+    }
 
-          
+    #sensorTable tr:hover {
+        background-color: #D6E9F8;
+    }
+
+    #sensorTable tr {
+        transition: background-color 0.2s;
+    }
           
       </style>
 
@@ -109,7 +122,7 @@ Unlike camera-based systems, Light Detection and Ranging (LiDAR) uses laser puls
 A similar measurement principle is used by ultrasonic sensors. However, instead of laser light, these sensors emit high-frequency sound waves and calculate the distance to nearby objects by measuring the time taken for their echoes to return (<a href="#ZenaTech">ZenaTech, no date</a>; <a href="#Tanwar2023">Tanwar, Sharma and Mittal, 2023</a>). Another technique involves the use of radar (Radio Detection and Ranging), which uses reflected radio waves to detect objects and can operate in conditions where vision-based systems may struggle (<a href="#Dukowitz2026">Dukowitz, 2026</a>; <a href="#Merei2025">Merei <i>et al.</i>, 2025</a>).
       
       Table 1. Comparison of sensors used for drone obstacle detection
-       <table style="width: 90%; overflow-wrap: normal; white-space: normal;">
+       <table id="sensorTable" style="width: 90%; overflow-wrap: normal; white-space: normal;">
     <tr>
       <th>Sensor</th>
       <th>Operating principle</th>
