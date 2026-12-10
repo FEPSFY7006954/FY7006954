@@ -44,6 +44,47 @@
     #sensorTable tr {
         transition: background-color 0.2s;
     }
+
+          <!Table of contents design>
+#contentsTable {
+    border-radius: 10px;
+    overflow: hidden;
+    background-color: white;
+}
+
+#contentsTable th {
+    background-color: #24445F;
+    color: white;
+    padding: 15px;
+}
+
+#contentsTable tr:nth-child(even) {
+    background-color: #EDF2F7;
+}
+
+#contentsTable tr:hover {
+    background-color: #D6E9F8;
+}
+
+#contentsTable tr {
+    transition: background-color 0.2s;
+}
+
+#contentsTable a {
+    color: #24445F;
+    text-decoration: none;
+    display: block;
+    padding: 5px;
+}
+
+#contentsTable a:hover {
+    text-decoration: underline;
+}
+
+#contentsTable a::after {
+    content: "›";
+    float: right;
+}
           
       </style>
 
@@ -67,7 +108,7 @@ pre {
 <body style="background-color:#EAF2F8;margin-left:50px;">
   
 <!table of contents>
-  <table>
+  <table id="contentsTable">
 
   <tr>
     <th><h3>Table of contents</h3></th>    
